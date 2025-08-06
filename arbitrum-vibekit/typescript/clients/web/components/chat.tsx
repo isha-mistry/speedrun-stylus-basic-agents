@@ -130,7 +130,7 @@ export function Chat({
               stop={stop}
               attachments={attachments}
               setAttachments={setAttachments}
-              messages={messages as UIMessage[]}  
+              messages={messages as UIMessage[]}
               setMessages={setMessages}
               append={append}
               selectedAgentId={selectedChatAgent}

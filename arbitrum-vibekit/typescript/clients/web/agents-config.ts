@@ -29,43 +29,43 @@ export const chatAgents = [
       },
     ],
   },
-  {
-    id: 'ember-counter' as const,
-    name: 'Counter',
-    description: 'Arbitrum Stylus counter smart contract agent (Rust-based)',
-    suggestedActions: [
-      {
-        title: 'Get current',
-        label: 'counter value',
-        action: 'What is the current counter value?',
-      },
-      {
-        title: 'Increment',
-        label: 'the counter',
-        action: 'Increment the counter by 1',
-      },
-      {
-        title: 'Set counter',
-        label: 'to 42',
-        action: 'Set the counter to 42',
-      },
-      {
-        title: 'Multiply counter',
-        label: 'by 3',
-        action: 'Multiply the counter by 3',
-      },
-      {
-        title: 'Add 25',
-        label: 'to counter',
-        action: 'Add 25 to the counter',
-      },
-      {
-        title: 'Send 0.001 ETH',
-        label: 'to add to counter',
-        action: 'Send 0.001 ETH to add to the counter',
-      },
-    ],
-  },
+  // {
+  //   id: 'ember-counter' as const,
+  //   name: 'Counter',
+  //   description: 'Arbitrum Stylus counter smart contract agent (Rust-based)',
+  //   suggestedActions: [
+  //     {
+  //       title: 'Get current',
+  //       label: 'counter value',
+  //       action: 'What is the current counter value?',
+  //     },
+  //     {
+  //       title: 'Increment',
+  //       label: 'the counter',
+  //       action: 'Increment the counter by 1',
+  //     },
+  //     {
+  //       title: 'Set counter',
+  //       label: 'to 42',
+  //       action: 'Set the counter to 42',
+  //     },
+  //     {
+  //       title: 'Multiply counter',
+  //       label: 'by 3',
+  //       action: 'Multiply the counter by 3',
+  //     },
+  //     {
+  //       title: 'Add 25',
+  //       label: 'to counter',
+  //       action: 'Add 25 to the counter',
+  //     },
+  //     {
+  //       title: 'Send 0.001 ETH',
+  //       label: 'to add to counter',
+  //       action: 'Send 0.001 ETH to add to the counter',
+  //     },
+  //   ],
+  // },
   // {
   //   id: 'langgraph-workflow' as const,
   //   name: 'Greeting Optimizer',
@@ -116,23 +116,23 @@ export const chatAgents = [
   //     },
   //   ],
   // },
-  // {
-  //   id: "ember-lp" as const,
-  //   name: "LPing",
-  //   description: "Camelot Liquidity Provisioning agent",
-  //   suggestedActions: [
-  //     {
-  //       title: "Provide Liquidity",
-  //       label: "on Arbitrum.",
-  //       action: "Provide Liquidity on Arbitrum.",
-  //     },
-  //     {
-  //       title: "Check",
-  //       label: "Liquidity positions",
-  //       action: "Check Positions",
-  //     },
-  //   ],
-  // },
+  {
+    id: "ember-lp" as const,
+    name: "LPing",
+    description: "Camelot Liquidity Provisioning agent",
+    suggestedActions: [
+      {
+        title: "Provide Liquidity",
+        label: "on Arbitrum.",
+        action: "Provide Liquidity on Arbitrum.",
+      },
+      {
+        title: "Check",
+        label: "Liquidity positions",
+        action: "Check Positions",
+      },
+    ],
+  },
   // {
   //   id: "ember-pendle" as const,
   //   name: "Pendle",
@@ -172,11 +172,11 @@ export const chatAgents = [
 export const DEFAULT_SERVER_URLS = new Map<ChatAgentId, string>([
   ['ember-aave', 'http://lending-agent-no-wallet:3001/sse'],
   ['ember-camelot', 'http://swapping-agent-no-wallet:3005/sse'],
-  ['ember-counter', 'http://counter-agent-no-wallet:3010/sse'],
+  // ['ember-counter', 'http://counter-agent-no-wallet:3010/sse'],
   // ['langgraph-workflow', 'http://langgraph-workflow-agent:3009/sse'],
   // ['quickstart-agent-template', 'http://quickstart-agent-template:3007/sse'],
   // ['allora-price-prediction-agent', 'http://allora-price-prediction-agent:3008/sse'],
-  // ["ember-lp", "http://liquidity-agent-no-wallet:3002/sse"],
+  ["ember-lp", "http://liquidity-agent-no-wallet:3002/sse"],
   // ["ember-pendle", "http://pendle-agent:3003/sse"],
 ]);
 
